@@ -1,0 +1,9 @@
+streamlit
+pypdf
+faiss-cpu
+langchain
+langchain-community
+sentence-transformers
+google-generativeai
+tiktoken
+python-dotenv
